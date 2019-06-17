@@ -1,5 +1,5 @@
 ### supervisord 守护golang 进程，实现优雅重启的例子:
-package main
+`package main
 
 import (
 	"context"
@@ -42,10 +42,10 @@ func main() {
 
 	log.Println("Server gracefully stopped")
 
-}
+}`
 ### supervisord.conf 配置
 
-[program:test]
+`[program:test]
 ;user=root
 command = /srv/www/test/test
 process_name = test
@@ -54,7 +54,7 @@ redirect_stderr=true
 autostart=true
 autorestart=true
 stopwaitsecs = 11
-stopsignal = INT
+stopsignal = INT`
 
 关键两行：
 stopwaitsecs = 11
