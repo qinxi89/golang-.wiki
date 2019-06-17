@@ -1,4 +1,4 @@
-# supervisord 守护golang 进程，实现优雅重启的例子:
+###supervisord 守护golang 进程，实现优雅重启的例子:
 package main
 
 import (
@@ -43,7 +43,7 @@ func main() {
 	log.Println("Server gracefully stopped")
 
 }
-# supervisord.conf 配置
+### supervisord.conf 配置
 
 [program:test]
 ;user=root
